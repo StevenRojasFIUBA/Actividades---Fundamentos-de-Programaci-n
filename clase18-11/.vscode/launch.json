@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": false,
-      "cwd": "/home/stevenisaac/Documentos/Fundamentos de Programacion/Practica/Actividades/Actividades---Fundamentos-de-Programaci-n/clase18-11/Ejercicio1",
-      "program": "/home/stevenisaac/Documentos/Fundamentos de Programacion/Practica/Actividades/Actividades---Fundamentos-de-Programaci-n/clase18-11/Ejercicio1/build/Debug/outDebug",
+      "cwd": "/home/stevenisaac/Documentos/Fundamentos de Programacion/Practica/Actividades/Actividades---Fundamentos-de-Programaci-n/clase18-11/Ejercicio4",
+      "program": "/home/stevenisaac/Documentos/Fundamentos de Programacion/Practica/Actividades/Actividades---Fundamentos-de-Programaci-n/clase18-11/Ejercicio4/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
